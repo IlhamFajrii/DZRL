@@ -80,6 +80,7 @@ Tombol **>** di samping Wi-Fi atau Bluetooth menampilkan daftar jaringan dan per
 - Pengaturan Dock berada di **Pengaturan → Dock → Kaca**.
 - Pengaturan Dynamic Island berada di **Pengaturan → Dynamic Island → Template** dan tampil saat template Polos dipilih.
 - Tersedia 10 template Dynamic Island: Grafit, Samudra, Aurora, Senja, Sakura, Anggur, Terminal, Orbit, Kontur, dan Gelombang. Warnanya dapat mengikuti template, warna aksen, atau pilihan Anda.
+- **Pengaturan → Tampilan → Tema** memasang salah satu template tersebut sekaligus mewarnai Dock dan warna aksen. Pilihan Polos mengembalikan tampilan bawaan.
 - Aurora Dynamic Island mengikuti warna template atau warna Dynamic Island jika digunakan.
 - Motif template Aurora, Sakura, Anggur, Kontur, Orbit, dan Gelombang bergerak perlahan. Cahaya dan garis kontur bergoyang, simpul orbit berputar, dan gelombang mengalir. Gerakan berhenti saat Dynamic Island tersembunyi, saat aplikasi layar penuh berjalan, atau saat opsi Kurangi animasi diaktifkan.
 - Saat tidak ada aktivitas, mata Bundzo berkedip dan melirik di Dynamic Island. Fitur ini aktif secara bawaan dan dapat dimatikan di **Pengaturan → Dynamic Island → Saat diam**. Mata tetap diam jika opsi Kurangi animasi diaktifkan.
