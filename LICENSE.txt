@@ -1,0 +1,45 @@
+LISENSI PENGGUNA DZRL (FREEWARE)
+
+Hak cipta (c) 2026 Ilham Fajri. Hak cipta dilindungi.
+
+Lisensi ini berlaku untuk binary dan installer resmi DZRL beserta berkas
+yang disertakan ("Aplikasi"). Dengan memasang atau menjalankan Aplikasi,
+Anda menyetujui ketentuan berikut.
+
+1. Yang boleh dilakukan
+   a. Memakai Aplikasi secara gratis, untuk keperluan pribadi maupun kerja,
+      di perangkat sebanyak yang Anda perlukan.
+   b. Membagikan installer atau zip resmi secara gratis, utuh dan tanpa
+      perubahan, termasuk berkas lisensinya.
+
+2. Yang tidak boleh dilakukan tanpa izin tertulis dari pemegang hak cipta
+   a. Menjual, menyewakan, atau memungut biaya atas Aplikasi.
+   b. Mengubah Aplikasi atau membagikan versi yang sudah diubah, termasuk
+      mengganti informasi donasi.
+   c. Membongkar, mendekompilasi, atau merekayasa balik Aplikasi, kecuali
+      sejauh diizinkan oleh hukum yang berlaku.
+   d. Memakai nama "DZRL" atau karya seni asli Aplikasi untuk produk lain.
+
+3. Source code
+   Source code tidak termasuk dalam lisensi ini.
+
+4. Donasi
+   Donasi bersifat sukarela. Aplikasi tetap gratis, dan donasi tidak memberi
+   hak, fitur, atau dukungan tambahan.
+
+5. Pihak ketiga
+   Pustaka pihak ketiga tetap tunduk pada lisensinya masing-masing, lihat
+   THIRD-PARTY-NOTICES.txt. Lisensi ini tidak membatasi hak yang diberikan
+   oleh lisensi tersebut. Windows adalah merek dagang Microsoft Corporation.
+   macOS dan Dynamic Island adalah merek dagang Apple Inc. DZRL tidak
+   berafiliasi dengan dan tidak didukung oleh kedua perusahaan itu.
+
+6. Tanpa jaminan
+   APLIKASI DISEDIAKAN "APA ADANYA", TANPA JAMINAN APA PUN, BAIK TERSURAT
+   MAUPUN TERSIRAT, TERMASUK JAMINAN KELAYAKAN JUAL, KESESUAIAN UNTUK TUJUAN
+   TERTENTU, DAN TIDAK ADANYA PELANGGARAN. SEJAUH DIIZINKAN HUKUM, PEMEGANG
+   HAK CIPTA TIDAK BERTANGGUNG JAWAB ATAS KLAIM, KERUGIAN, ATAU KEWAJIBAN APA
+   PUN YANG TIMBUL DARI APLIKASI ATAU PEMAKAIANNYA.
+
+7. Pengakhiran
+   Izin dalam lisensi ini berakhir bila Anda melanggar ketentuannya.

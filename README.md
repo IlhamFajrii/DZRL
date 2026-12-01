@@ -1,0 +1,121 @@
+![Versi](https://img.shields.io/badge/versi-0.7.2-blue)
+![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
+![Rust](https://img.shields.io/badge/dibuat_dengan-Rust-000000?logo=rust&logoColor=white)
+
+# DZRL
+
+DZRL adalah aplikasi gratis untuk Windows 11 dengan desain modern dan dinamis. Aplikasi ini menghadirkan Dock di bagian bawah layar dan Dynamic Island di tengah atas layar. DZRL dibuat dengan Rust tanpa Electron maupun web view, dan antarmukanya berbahasa Indonesia.
+
+## Unduhan
+
+Berkas tersedia di halaman [Releases](../../releases/latest).
+
+| Berkas | Keterangan |
+|---|---|
+| `DZRL-Setup-0.7.2.exe` | Installer, disarankan untuk sebagian besar pengguna |
+| `DZRL-0.7.2-win-x64.zip` | Versi tanpa installer |
+| `SHA256SUMS.txt` | Untuk memeriksa keutuhan unduhan |
+
+## Pemasangan
+
+DZRL memerlukan Windows 11 64-bit dan ruang kosong sekitar 650 MB.
+
+1. Jalankan `DZRL-Setup-0.7.2.exe`, lalu pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
+2. Installer belum ditandatangani secara digital, sehingga Windows SmartScreen dapat menampilkan peringatan. Pilih **More info** (**Info selengkapnya**), lalu **Run anyway** (**Tetap jalankan**).
+
+Untuk versi tanpa installer, ekstrak `DZRL-0.7.2-win-x64.zip`, lalu jalankan `dzrl.exe`. Berkas `dzrl.exe` dan `dzrl-guard.exe` harus berada di folder yang sama. `dzrl-guard.exe` memulihkan taskbar jika DZRL tertutup secara paksa.
+
+Untuk memeriksa keutuhan unduhan, jalankan `Get-FileHash <nama-berkas>` di PowerShell, lalu cocokkan hasilnya dengan isi `SHA256SUMS.txt`.
+
+Untuk berpindah antara kedua jenis pemasangan, hapus DZRL terlebih dahulu.
+
+DZRL dapat dihapus melalui **Pengaturan Windows → Aplikasi**. Saat proses penghapusan, Anda dapat memilih apakah pengaturan DZRL ikut dihapus.
+
+## Fitur
+
+### Dock
+
+- Ikon membesar saat disorot kursor, dengan penanda aplikasi yang sedang berjalan dan pratinjau jendela secara langsung.
+- Klik kanan aplikasi untuk menyematkan, melepas, atau menutupnya. Klik kanan tombol Start untuk menambahkan aplikasi. Urutan ikon dapat diubah dengan menyeretnya.
+- Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Dock → Ikon aplikasi**.
+- Tersedia efek perkecil jendela (Corong atau Mengecil), folder Unduhan, dan tempat sampah.
+- Dock dapat diatur untuk memberi ruang sendiri, tampil di atas jendela, atau sembunyi otomatis. Sembunyi otomatis adalah pilihan bawaan untuk Dock dan Dynamic Island.
+- Saat DZRL diatur berjalan ketika masuk Windows, taskbar bawaan disiapkan tetap tersembunyi sejak sesi sebelumnya, sehingga DZRL tampil lebih dulu. Jika DZRL tidak berjalan, arahkan kursor ke tepi bawah layar untuk memunculkan taskbar.
+
+### Dynamic Island
+
+Dynamic Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk membukanya, lalu berpindah halaman melalui tab di kiri atas atau dengan menggulir.
+
+| Halaman | Isi |
+|---|---|
+| Sedang Diputar | Kontrol musik, lirik, dan visualizer dengan warna pilihan |
+| Rak Berkas | Simpan berkas, kirim ke ponsel melalui kode QR, salin, buka dengan aplikasi lain, dan aksi cepat |
+| Sesi Fokus | Timer, sesi fokus, dan kalender Windows |
+| Daftar Tugas | Tugas dan pengingat (`Ctrl+Alt+N`) |
+| Panel Kontrol | Wi-Fi, Bluetooth, volume, kecerahan, tangkapan layar, output suara, dan sakelar cepat |
+
+Dynamic Island juga menampilkan progres unduhan, pengingat rapat, dan notifikasi perangkat yang tersambung. Arahkan kursor ke tanggal di bagian atas, atau klik, untuk melihat kalender satu bulan beserta acara Kalender Windows.
+
+### Konversi berkas
+
+Seret berkas ke Dynamic Island, lalu pilih zona **Aksi cepat**. Tombol yang tampil menyesuaikan jenis berkas, dan hasilnya disimpan di folder yang sama.
+
+| Berkas asal | Hasil |
+|---|---|
+| Gambar | Ukuran 50%, JPG, PNG, atau PDF (beberapa gambar digabung) |
+| Word, Excel, PowerPoint | PDF |
+| HTML | PDF, melalui Microsoft Edge bawaan Windows |
+| PDF | Word, JPG, PowerPoint, atau PDF/A |
+| Semua jenis berkas | ZIP |
+
+Microsoft Office tidak diperlukan karena dokumen diproses oleh LibreOffice yang disertakan dalam DZRL. Konversi berjalan sebagai proses terpisah yang ditutup setelah selesai, sehingga tidak memakai memori saat tidak digunakan. Konversi dokumen pertama memerlukan waktu lebih lama daripada konversi berikutnya.
+
+### Panel Kontrol
+
+Tombol **>** di samping Wi-Fi atau Bluetooth menampilkan daftar jaringan dan perangkat. Mode pesawat, hotspot seluler, dan Lampu malam dapat diubah langsung. Cast, Proyeksikan, dan Teks langsung membuka panel Windows, sedangkan Berbagi sekitar dan Aksesibilitas membuka Pengaturan Windows.
+
+### Tampilan
+
+- Dock dan Dynamic Island memiliki pengaturan bahan (Buram atau Kristal), keburaman, dan transparansi masing-masing. Bahan bawaannya Buram berwarna hitam, dan warnanya dapat dipilih.
+- Pengaturan Dock berada di **Pengaturan → Dock → Kaca**.
+- Pengaturan Dynamic Island berada di **Pengaturan → Dynamic Island → Template** dan tampil saat template Polos dipilih.
+- Tersedia 10 template Dynamic Island: Grafit, Samudra, Aurora, Senja, Sakura, Anggur, Terminal, Orbit, Kontur, dan Gelombang. Warnanya dapat mengikuti template, warna aksen, atau pilihan Anda.
+- Aurora Dynamic Island mengikuti warna template atau warna Dynamic Island jika digunakan.
+- Motif template Aurora, Sakura, Anggur, Kontur, Orbit, dan Gelombang bergerak perlahan. Cahaya dan garis kontur bergoyang, simpul orbit berputar, dan gelombang mengalir. Gerakan berhenti saat Dynamic Island tersembunyi, saat aplikasi layar penuh berjalan, atau saat opsi Kurangi animasi diaktifkan.
+- Saat tidak ada aktivitas, mata Bundzo berkedip dan melirik di Dynamic Island. Fitur ini aktif secara bawaan dan dapat dimatikan di **Pengaturan → Dynamic Island → Saat diam**. Mata tetap diam jika opsi Kurangi animasi diaktifkan.
+
+Pengaturan DZRL dibuka melalui ikon roda gigi di Dynamic Island atau ikon DZRL di area notifikasi. Untuk keluar, pilih **Pengaturan → Umum → Keluar** atau gunakan menu ikon tersebut.
+
+## Data dan privasi
+
+Pengaturan disimpan di `%APPDATA%\DZRL`.
+
+- DZRL tidak mengirim telemetri dan tidak memeriksa pembaruan.
+- Jika berkas `.lrc` lokal tidak tersedia, judul, artis, album, dan durasi lagu dikirim ke [LRCLIB](https://lrclib.net) untuk mencari lirik. Fitur ini dapat dimatikan di Pengaturan.
+- Fitur Kirim ke HP menjalankan server web sementara di jaringan lokal dengan tautan acak, dan berhenti setelah 15 menit tanpa aktivitas.
+- Konversi HTML ke PDF menjalankan skrip pada halaman tersebut, sama seperti saat dibuka di peramban.
+
+## Keterbatasan
+
+- Tombol **^** untuk ikon tersembunyi taskbar hanya berfungsi pada Windows berbahasa Inggris atau Indonesia.
+- Mode pesawat, Lampu malam, dan pemilihan output suara memakai antarmuka Windows yang tidak terdokumentasi, sehingga dapat berhenti berfungsi setelah pembaruan Windows.
+- Daftar Wi-Fi memerlukan izin akses lokasi Windows.
+- Tombol Batal pada Kirim ke HP tidak menghentikan unduhan yang sedang berjalan.
+- Tata letak dokumen Office hasil konversi dapat berbeda dari Microsoft Office, terutama jika font yang dipakai tidak tersedia.
+- Konversi PDF ke Word menghasilkan kotak-kotak teks, sehingga paragraf dan tabel tidak mudah disunting. Hasil PowerPoint dan PDF/A berupa gambar setiap halaman.
+- Berkas yang dilindungi kata sandi tidak didukung.
+- Teks bawaan wizard installer masih berbahasa Inggris.
+
+## Dukung pengembangan
+
+Jika DZRL bermanfaat, Anda dapat mendukung pengembangannya melalui QRIS **DzrlDev**. Donasi bersifat sukarela. Sebelum membayar, pastikan nama penerima di aplikasi pembayaran Anda sesuai.
+
+QRIS yang sama dapat dibuka dari aplikasi melalui tombol **Belikan aku kopi** di Pengaturan DZRL.
+
+<img src="belikanakukopi.jpeg" alt="Kode QRIS DzrlDev, NMID ID1026651023313" width="320">
+
+## Lisensi
+
+DZRL gratis digunakan dan boleh dibagikan ulang tanpa perubahan, tetapi tidak untuk dijual. Ketentuan lengkap tersedia di [LICENSE.txt](LICENSE.txt), dan lisensi pustaka pihak ketiga tercantum di `THIRD-PARTY-NOTICES.txt`. DZRL menyertakan [LibreOffice](https://www.libreoffice.org) dari The Document Foundation (MPL-2.0), dengan teks lisensi di folder `office`.
+
+Copyright © 2026 Ilham Fajri.

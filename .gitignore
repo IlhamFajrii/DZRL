@@ -1,0 +1,8 @@
+# diunggah lewat GitHub Releases, bukan ke repo
+*.exe
+*.zip
+SHA256SUMS.txt
+
+# berkas editor / OS
+Thumbs.db
+desktop.ini
