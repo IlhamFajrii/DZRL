@@ -1,14 +1,29 @@
-![Versi](https://img.shields.io/badge/versi-0.7.8-blue)
-![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
-![Rust](https://img.shields.io/badge/dibuat_dengan-Rust-000000?logo=rust&logoColor=white)
+<div align="center">
 
 # DZRL
 
-DZRL adalah aplikasi gratis untuk Windows 11 dengan desain modern dan dinamis. Aplikasi ini menghadirkan Dock di bagian bawah layar dan Dynamic Island di tengah atas layar. DZRL dibuat dengan Rust tanpa Electron maupun web view, dan antarmukanya berbahasa Indonesia.
+Dock dan Dynamic Island untuk Windows 11. Gratis, ditulis dengan Rust, berbahasa Indonesia.
+
+[![Versi](https://img.shields.io/badge/versi-0.7.8-blue)](../../releases/latest)
+![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
+[![Lisensi](https://img.shields.io/badge/lisensi-Freeware-success)](LICENSE.txt)
+
+![Rust](https://img.shields.io/badge/Rust-2021-000000?logo=rust&logoColor=white)
+![windows-rs](https://img.shields.io/badge/windows--rs-0.62-5C2D91)
+![API](https://img.shields.io/badge/API-Win32_%7C_WinRT-0078D4)
+![Grafis](https://img.shields.io/badge/grafis-Direct2D_%7C_Direct3D_11_%7C_Composition-107C10)
+![Installer](https://img.shields.io/badge/installer-Inno_Setup-264B99)
+![LibreOffice](https://img.shields.io/badge/konversi-LibreOffice-18A303?logo=libreoffice&logoColor=white)
+
+[**Unduh rilis terbaru**](../../releases/latest)
+
+[Pemasangan](#pemasangan) · [Fitur](#fitur) · [Data dan privasi](#data-dan-privasi) · [Keterbatasan](#keterbatasan) · [Lisensi](#lisensi)
+
+</div>
+
+DZRL menaruh Dock di bagian bawah layar dan Dynamic Island di tengah atas layar. Dock memuat aplikasi yang disematkan dan yang sedang berjalan. Dynamic Island menyatukan kontrol musik, rak berkas, sesi fokus, daftar tugas, dan panel kontrol. Antarmukanya digambar secara native, tanpa Electron maupun web view.
 
 ## Unduhan
-
-Berkas tersedia di halaman [Releases](../../releases/latest).
 
 | Berkas | Keterangan |
 |---|---|
@@ -16,20 +31,39 @@ Berkas tersedia di halaman [Releases](../../releases/latest).
 | `DZRL-0.7.8-win-x64.zip` | Versi tanpa installer |
 | `SHA256SUMS.txt` | Untuk memeriksa keutuhan unduhan |
 
+Semua berkas tersedia di halaman [Releases](../../releases/latest).
+
 ## Pemasangan
 
 DZRL memerlukan Windows 11 64-bit dan ruang kosong sekitar 650 MB.
 
-1. Jalankan `DZRL-Setup-0.7.8.exe`, lalu pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
+### Dengan installer
+
+1. Jalankan `DZRL-Setup-0.7.8.exe`.
 2. Installer belum ditandatangani secara digital, sehingga Windows SmartScreen dapat menampilkan peringatan. Pilih **More info** (**Info selengkapnya**), lalu **Run anyway** (**Tetap jalankan**).
+3. Pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna dapat menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
 
-Untuk versi tanpa installer, ekstrak `DZRL-0.7.8-win-x64.zip`, lalu jalankan `dzrl.exe`. Berkas `dzrl.exe`, `dzrl-guard.exe`, dan `dzrl-hook.exe` harus berada di folder yang sama. `dzrl-guard.exe` memulihkan taskbar jika DZRL tertutup secara paksa; `dzrl-hook.exe` hanya dipakai bila Alt+Tab DZRL dinyalakan dan Anda mengizinkannya berjalan sebagai administrator.
+### Tanpa installer
 
-Untuk memeriksa keutuhan unduhan, jalankan `Get-FileHash <nama-berkas>` di PowerShell, lalu cocokkan hasilnya dengan isi `SHA256SUMS.txt`.
+Ekstrak `DZRL-0.7.8-win-x64.zip`, lalu jalankan `dzrl.exe`. Ketiga berkas berikut harus berada di folder yang sama.
 
-Untuk berpindah antara kedua jenis pemasangan, hapus DZRL terlebih dahulu.
+| Berkas | Fungsi |
+|---|---|
+| `dzrl.exe` | Aplikasi utama |
+| `dzrl-guard.exe` | Memulihkan taskbar jika DZRL tertutup secara paksa |
+| `dzrl-hook.exe` | Helper Alt+Tab, hanya dipakai bila Alt+Tab DZRL dinyalakan dan Anda mengizinkannya berjalan sebagai administrator |
 
-DZRL dapat dihapus melalui **Pengaturan Windows → Aplikasi**. Saat proses penghapusan, Anda dapat memilih apakah pengaturan DZRL ikut dihapus.
+### Memeriksa keutuhan unduhan
+
+Jalankan perintah ini di PowerShell, lalu cocokkan hasilnya dengan isi `SHA256SUMS.txt`.
+
+```powershell
+Get-FileHash .\DZRL-Setup-0.7.8.exe
+```
+
+### Menghapus
+
+Hapus DZRL melalui **Pengaturan Windows → Aplikasi**. Saat proses penghapusan, Anda dapat memilih apakah pengaturan DZRL ikut dihapus. Untuk berpindah antara versi installer dan versi tanpa installer, hapus DZRL terlebih dahulu.
 
 ## Fitur
 
@@ -37,18 +71,11 @@ DZRL dapat dihapus melalui **Pengaturan Windows → Aplikasi**. Saat proses peng
 
 - Ikon membesar saat disorot kursor, dengan penanda aplikasi yang sedang berjalan dan pratinjau jendela secara langsung.
 - Klik kanan aplikasi untuk menyematkan, melepas, atau menutupnya. Klik kanan tombol Start untuk menambahkan aplikasi. Urutan ikon dapat diubah dengan menyeretnya.
-- Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Dock → Ikon aplikasi**.
+- Enam gaya di **Pengaturan → Dock → Gaya**: Klasik, Bar Tengah, Bar Kiri, Kapsul, Panggung, dan Pojok.
+- Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Dock → Ikon aplikasi**. Ikon File Explorer tersedia dalam versi Bundzo, minimal, atau bawaan Windows.
 - Tersedia efek perkecil jendela (Corong atau Mengecil), folder Unduhan, dan tempat sampah.
-- Dock dapat diatur untuk memberi ruang sendiri, tampil di atas jendela, atau sembunyi otomatis. Sembunyi otomatis adalah pilihan bawaan untuk Dock dan Dynamic Island.
+- Cara tampil: Beri ruang, Di atas jendela, atau Sembunyi otomatis. Sembunyi otomatis adalah bawaan untuk Dock dan Dynamic Island.
 - Saat DZRL diatur berjalan ketika masuk Windows, taskbar bawaan disiapkan tetap tersembunyi sejak sesi sebelumnya, sehingga DZRL tampil lebih dulu. Jika DZRL tidak berjalan, arahkan kursor ke tepi bawah layar untuk memunculkan taskbar.
-
-### Alt+Tab
-
-DZRL dapat menggantikan pengalih jendela bawaan Windows (mati secara bawaan, dinyalakan di Pengaturan). Tahan **Alt** lalu tekan **Tab** untuk maju, **Shift+Tab** atau panah kiri untuk mundur, dan **Esc** untuk membatalkan. Ketukan cepat langsung berpindah ke jendela sebelumnya; kartu jendela baru muncul bila Alt ditahan sekejap.
-
-- Sepuluh gaya di **Pengaturan → Umum → Alt+Tab**: 3D CoverFlow, Present Windows, 3D Flip, Horizontal Slide, Exposé, Acrylic, Zoom & Scale, 3D Carousel, Fade & Blur, dan Holographic.
-- Fitur ini mati secara bawaan; nyalakan di **Pengaturan → Umum → Alt+Tab**. Dimatikan lagi di pengaturan yang sama, Alt+Tab Windows bekerja seperti biasa. Gerak mengikuti pengaturan Kurangi animasi.
-- Jendela aplikasi yang berjalan sebagai administrator umumnya tidak dapat dicegat oleh DZRL biasa; saat jendela itu aktif, yang tampil tetap Alt+Tab Windows.
 
 ### Dynamic Island
 
@@ -62,7 +89,32 @@ Dynamic Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk m
 | Daftar Tugas | Tugas dan pengingat (`Ctrl+Alt+N`) |
 | Panel Kontrol | Wi-Fi, Bluetooth, volume, kecerahan, tangkapan layar, output suara, dan sakelar cepat |
 
-Dynamic Island juga menampilkan progres unduhan, pengingat rapat, dan notifikasi perangkat yang tersambung. Arahkan kursor ke tanggal di bagian atas, atau klik, untuk melihat kalender satu bulan beserta acara Kalender Windows.
+- Progres unduhan, pengingat rapat, dan notifikasi perangkat tersambung ikut tampil di Dynamic Island.
+- Arahkan kursor ke tanggal di bagian atas, atau klik, untuk melihat kalender satu bulan beserta acara Kalender Windows.
+- Tombol **^** di sebelah ikon roda gigi membuka ikon tersembunyi milik taskbar Windows, termasuk saat taskbar disembunyikan.
+
+### Panel Kontrol
+
+Ikon bulat Wi-Fi dan Bluetooth menyalakan atau mematikan radio, sedangkan bagian lain pada barisnya membuka daftar jaringan atau perangkat. Jaringan tersimpan dapat disambungkan langsung. Jaringan baru dan perangkat Bluetooth dibuka melalui panel Windows.
+
+Mode pesawat, hotspot seluler, dan Lampu malam dapat diubah langsung. Cast, Proyeksikan, dan Teks langsung membuka panel Windows, sedangkan Berbagi sekitar dan Aksesibilitas membuka Pengaturan Windows.
+
+### Alt+Tab
+
+DZRL dapat menggantikan pengalih jendela bawaan Windows. Fitur ini mati secara bawaan dan dinyalakan di **Pengaturan → Umum → Alt+Tab**. Jika dimatikan lagi, Alt+Tab Windows kembali bekerja.
+
+| Tombol | Aksi |
+|---|---|
+| **Alt+Tab** | Maju |
+| **Shift+Tab** atau panah kiri, sambil menahan Alt | Mundur |
+| **Esc** | Membatalkan |
+| Klik kartu | Berpindah ke jendelanya |
+| Klik tombol silang pada kartu | Menutup jendela |
+
+- Ketukan cepat langsung berpindah ke jendela sebelumnya. Kartu jendela baru muncul bila Alt ditahan sekejap.
+- Sepuluh gaya: 3D CoverFlow, Present Windows, 3D Flip, Horizontal Slide, Exposé, Acrylic, Zoom & Scale, 3D Carousel, Fade & Blur, dan Holographic.
+- Saat fitur dinyalakan, DZRL meminta izin administrator satu kali untuk mendaftarkan `dzrl-hook.exe`, supaya Alt+Tab juga bekerja ketika jendela administrator aktif. Bila izin ditolak, yang tampil pada jendela tersebut adalah Alt+Tab Windows.
+- Panel Windows Search atau Start yang sedang terbuka akan ditutup saat Alt+Tab muncul, dan teks yang belum selesai diketik di dalamnya hilang.
 
 ### Konversi berkas
 
@@ -78,22 +130,18 @@ Seret berkas ke Dynamic Island, lalu pilih zona **Aksi cepat**. Tombol yang tamp
 
 Microsoft Office tidak diperlukan karena dokumen diproses oleh LibreOffice yang disertakan dalam DZRL. Konversi berjalan sebagai proses terpisah yang ditutup setelah selesai, sehingga tidak memakai memori saat tidak digunakan. Konversi dokumen pertama memerlukan waktu lebih lama daripada konversi berikutnya.
 
-### Panel Kontrol
-
-Tombol **>** di samping Wi-Fi atau Bluetooth menampilkan daftar jaringan dan perangkat. Mode pesawat, hotspot seluler, dan Lampu malam dapat diubah langsung. Cast, Proyeksikan, dan Teks langsung membuka panel Windows, sedangkan Berbagi sekitar dan Aksesibilitas membuka Pengaturan Windows.
-
 ### Tampilan
 
-- Dock dan Dynamic Island memiliki pengaturan bahan (Buram atau Kristal), keburaman, dan transparansi masing-masing. Bahan bawaannya Buram berwarna hitam, dan warnanya dapat dipilih.
-- Pengaturan Dock berada di **Pengaturan → Dock → Kaca**.
-- Pengaturan Dynamic Island berada di **Pengaturan → Dynamic Island → Template** dan tampil saat template Polos dipilih.
-- Tersedia 10 template Dynamic Island: Grafit, Samudra, Aurora, Senja, Sakura, Anggur, Terminal, Orbit, Kontur, dan Gelombang. Warnanya dapat mengikuti template, warna aksen, atau pilihan Anda.
-- **Pengaturan → Tampilan → Tema** memasang salah satu template tersebut sekaligus mewarnai Dock dan warna aksen. Pilihan Polos mengembalikan tampilan bawaan.
-- Aurora Dynamic Island mengikuti warna template atau warna Dynamic Island jika digunakan.
-- Motif template Aurora, Sakura, Anggur, Kontur, Orbit, dan Gelombang bergerak perlahan. Cahaya dan garis kontur bergoyang, simpul orbit berputar, dan gelombang mengalir. Gerakan berhenti saat Dynamic Island tersembunyi, saat aplikasi layar penuh berjalan, atau saat opsi Kurangi animasi diaktifkan.
-- Saat tidak ada aktivitas, mata Bundzo berkedip dan melirik di Dynamic Island. Fitur ini aktif secara bawaan dan dapat dimatikan di **Pengaturan → Dynamic Island → Saat diam**. Mata tetap diam jika opsi Kurangi animasi diaktifkan.
+- Tersedia 13 template untuk Dynamic Island dan Dock: Grafit, Samudra, Aurora, Senja, Sakura, Anggur, Terminal, Orbit, Kontur, Gelombang, Claymorphism, Neomorphism, dan Maximalism. Pilihan bawaannya Polos.
+- Claymorphism, Neomorphism, dan Maximalism mengubah bentuk seluruh antarmuka, bukan hanya warnanya.
+- **Pengaturan → Tampilan → Tema** memasang satu template sekaligus ke Dynamic Island, Dock, dan warna aksen.
+- Saat template Polos dipakai, bahan (Buram atau Kristal), keburaman, dan transparansi dapat diatur di **Pengaturan → Dock → Kaca** dan **Pengaturan → Dynamic Island → Template**.
+- Motif bergerak pada template berhenti saat Dynamic Island tersembunyi, saat aplikasi layar penuh berjalan, atau saat Kurangi animasi diaktifkan.
+- Saat tidak ada aktivitas, mata Bundzo berkedip dan melirik di Dynamic Island. Fitur ini dapat dimatikan di **Pengaturan → Dynamic Island → Saat diam**.
 
-Pengaturan DZRL dibuka melalui ikon roda gigi di Dynamic Island atau ikon DZRL di area notifikasi. Untuk keluar, pilih **Pengaturan → Umum → Keluar** atau gunakan menu ikon tersebut.
+### Membuka Pengaturan dan keluar
+
+Buka Pengaturan melalui ikon roda gigi di Dynamic Island atau ikon DZRL di area notifikasi. Jika Dynamic Island dimatikan, Pengaturan juga dapat dibuka dengan menjalankan DZRL sekali lagi. Untuk keluar, pilih **Pengaturan → Umum → Keluar** atau gunakan menu ikon di area notifikasi.
 
 ## Data dan privasi
 
@@ -117,14 +165,16 @@ Pengaturan disimpan di `%APPDATA%\DZRL`.
 
 ## Dukung pengembangan
 
-Jika DZRL bermanfaat, Anda dapat mendukung pengembangannya melalui QRIS **DzrlDev**. Donasi bersifat sukarela. Sebelum membayar, pastikan nama penerima di aplikasi pembayaran Anda sesuai.
+Jika DZRL bermanfaat, Anda dapat mendukung pengembangannya melalui QRIS **DzrlDev**. Donasi bersifat sukarela. Sebelum membayar, pastikan nama penerima di aplikasi pembayaran Anda sesuai. QRIS yang sama dapat dibuka dari aplikasi melalui tombol **Belikan aku kopi** di Pengaturan DZRL.
 
-QRIS yang sama dapat dibuka dari aplikasi melalui tombol **Belikan aku kopi** di Pengaturan DZRL.
-
+<div align="center">
 <img src="belikanakukopi.jpeg" alt="Kode QRIS DzrlDev, NMID ID1026651023313" width="320">
+</div>
 
 ## Lisensi
 
-DZRL gratis digunakan dan boleh dibagikan ulang tanpa perubahan, tetapi tidak untuk dijual. Ketentuan lengkap tersedia di [LICENSE.txt](LICENSE.txt), dan lisensi pustaka pihak ketiga tercantum di `THIRD-PARTY-NOTICES.txt`. DZRL menyertakan [LibreOffice](https://www.libreoffice.org) dari The Document Foundation (MPL-2.0), dengan teks lisensi di folder `office`.
+DZRL gratis dipakai untuk keperluan pribadi maupun kerja. Installer dan zip resmi boleh dibagikan ulang secara utuh dan gratis, tetapi tidak untuk dijual. Source code tidak termasuk dalam lisensi ini. Ketentuan lengkap tersedia di [LICENSE.txt](LICENSE.txt).
+
+Lisensi pustaka pihak ketiga tercantum di [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). DZRL menyertakan [LibreOffice](https://www.libreoffice.org) dari The Document Foundation (MPL-2.0), dengan teks lisensi di folder `office`.
 
 Copyright © 2026 Ilham Fajri.
