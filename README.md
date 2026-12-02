@@ -1,4 +1,4 @@
-![Versi](https://img.shields.io/badge/versi-0.7.7-blue)
+![Versi](https://img.shields.io/badge/versi-0.7.8-blue)
 ![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
 ![Rust](https://img.shields.io/badge/dibuat_dengan-Rust-000000?logo=rust&logoColor=white)
 
@@ -12,18 +12,18 @@ Berkas tersedia di halaman [Releases](../../releases/latest).
 
 | Berkas | Keterangan |
 |---|---|
-| `DZRL-Setup-0.7.7.exe` | Installer, disarankan untuk sebagian besar pengguna |
-| `DZRL-0.7.7-win-x64.zip` | Versi tanpa installer |
+| `DZRL-Setup-0.7.8.exe` | Installer, disarankan untuk sebagian besar pengguna |
+| `DZRL-0.7.8-win-x64.zip` | Versi tanpa installer |
 | `SHA256SUMS.txt` | Untuk memeriksa keutuhan unduhan |
 
 ## Pemasangan
 
 DZRL memerlukan Windows 11 64-bit dan ruang kosong sekitar 650 MB.
 
-1. Jalankan `DZRL-Setup-0.7.7.exe`, lalu pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
+1. Jalankan `DZRL-Setup-0.7.8.exe`, lalu pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
 2. Installer belum ditandatangani secara digital, sehingga Windows SmartScreen dapat menampilkan peringatan. Pilih **More info** (**Info selengkapnya**), lalu **Run anyway** (**Tetap jalankan**).
 
-Untuk versi tanpa installer, ekstrak `DZRL-0.7.7-win-x64.zip`, lalu jalankan `dzrl.exe`. Berkas `dzrl.exe`, `dzrl-guard.exe`, dan `dzrl-hook.exe` harus berada di folder yang sama. `dzrl-guard.exe` memulihkan taskbar jika DZRL tertutup secara paksa; `dzrl-hook.exe` hanya dipakai bila Alt+Tab DZRL dinyalakan dan Anda mengizinkannya berjalan sebagai administrator.
+Untuk versi tanpa installer, ekstrak `DZRL-0.7.8-win-x64.zip`, lalu jalankan `dzrl.exe`. Berkas `dzrl.exe`, `dzrl-guard.exe`, dan `dzrl-hook.exe` harus berada di folder yang sama. `dzrl-guard.exe` memulihkan taskbar jika DZRL tertutup secara paksa; `dzrl-hook.exe` hanya dipakai bila Alt+Tab DZRL dinyalakan dan Anda mengizinkannya berjalan sebagai administrator.
 
 Untuk memeriksa keutuhan unduhan, jalankan `Get-FileHash <nama-berkas>` di PowerShell, lalu cocokkan hasilnya dengan isi `SHA256SUMS.txt`.
 
