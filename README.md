@@ -1,4 +1,4 @@
-![Versi](https://img.shields.io/badge/versi-0.7.6-blue)
+![Versi](https://img.shields.io/badge/versi-0.7.7-blue)
 ![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
 ![Rust](https://img.shields.io/badge/dibuat_dengan-Rust-000000?logo=rust&logoColor=white)
 
@@ -12,18 +12,18 @@ Berkas tersedia di halaman [Releases](../../releases/latest).
 
 | Berkas | Keterangan |
 |---|---|
-| `DZRL-Setup-0.7.6.exe` | Installer, disarankan untuk sebagian besar pengguna |
-| `DZRL-0.7.6-win-x64.zip` | Versi tanpa installer |
+| `DZRL-Setup-0.7.7.exe` | Installer, disarankan untuk sebagian besar pengguna |
+| `DZRL-0.7.7-win-x64.zip` | Versi tanpa installer |
 | `SHA256SUMS.txt` | Untuk memeriksa keutuhan unduhan |
 
 ## Pemasangan
 
 DZRL memerlukan Windows 11 64-bit dan ruang kosong sekitar 650 MB.
 
-1. Jalankan `DZRL-Setup-0.7.6.exe`, lalu pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
+1. Jalankan `DZRL-Setup-0.7.7.exe`, lalu pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
 2. Installer belum ditandatangani secara digital, sehingga Windows SmartScreen dapat menampilkan peringatan. Pilih **More info** (**Info selengkapnya**), lalu **Run anyway** (**Tetap jalankan**).
 
-Untuk versi tanpa installer, ekstrak `DZRL-0.7.6-win-x64.zip`, lalu jalankan `dzrl.exe`. Berkas `dzrl.exe` dan `dzrl-guard.exe` harus berada di folder yang sama. `dzrl-guard.exe` memulihkan taskbar jika DZRL tertutup secara paksa.
+Untuk versi tanpa installer, ekstrak `DZRL-0.7.7-win-x64.zip`, lalu jalankan `dzrl.exe`. Berkas `dzrl.exe`, `dzrl-guard.exe`, dan `dzrl-hook.exe` harus berada di folder yang sama. `dzrl-guard.exe` memulihkan taskbar jika DZRL tertutup secara paksa; `dzrl-hook.exe` hanya dipakai bila Alt+Tab DZRL dinyalakan dan Anda mengizinkannya berjalan sebagai administrator.
 
 Untuk memeriksa keutuhan unduhan, jalankan `Get-FileHash <nama-berkas>` di PowerShell, lalu cocokkan hasilnya dengan isi `SHA256SUMS.txt`.
 
@@ -44,10 +44,10 @@ DZRL dapat dihapus melalui **Pengaturan Windows → Aplikasi**. Saat proses peng
 
 ### Alt+Tab
 
-DZRL menggantikan pengalih jendela bawaan Windows. Tahan **Alt** lalu tekan **Tab** untuk maju, **Shift+Tab** atau panah kiri untuk mundur, dan **Esc** untuk membatalkan. Ketukan cepat langsung berpindah ke jendela sebelumnya; kartu jendela baru muncul bila Alt ditahan sekejap.
+DZRL dapat menggantikan pengalih jendela bawaan Windows (mati secara bawaan, dinyalakan di Pengaturan). Tahan **Alt** lalu tekan **Tab** untuk maju, **Shift+Tab** atau panah kiri untuk mundur, dan **Esc** untuk membatalkan. Ketukan cepat langsung berpindah ke jendela sebelumnya; kartu jendela baru muncul bila Alt ditahan sekejap.
 
 - Sepuluh gaya di **Pengaturan → Umum → Alt+Tab**: 3D CoverFlow, Present Windows, 3D Flip, Horizontal Slide, Exposé, Acrylic, Zoom & Scale, 3D Carousel, Fade & Blur, dan Holographic.
-- Fitur ini dapat dimatikan di pengaturan yang sama, lalu Alt+Tab Windows bekerja seperti biasa. Gerak mengikuti pengaturan Kurangi animasi.
+- Fitur ini mati secara bawaan; nyalakan di **Pengaturan → Umum → Alt+Tab**. Dimatikan lagi di pengaturan yang sama, Alt+Tab Windows bekerja seperti biasa. Gerak mengikuti pengaturan Kurangi animasi.
 - Jendela aplikasi yang berjalan sebagai administrator umumnya tidak dapat dicegat oleh DZRL biasa; saat jendela itu aktif, yang tampil tetap Alt+Tab Windows.
 
 ### Dynamic Island
