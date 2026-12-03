@@ -4,7 +4,7 @@
 
 Dock dan Dynamic Island untuk Windows 11. Gratis, ditulis dengan Rust, berbahasa Indonesia.
 
-[![Versi](https://img.shields.io/badge/versi-0.7.8-blue)](../../releases/latest)
+[![Versi](https://img.shields.io/badge/versi-0.7.9-blue)](../../releases/latest)
 ![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
 [![Lisensi](https://img.shields.io/badge/lisensi-Freeware-success)](LICENSE.txt)
 
@@ -27,8 +27,8 @@ DZRL menaruh Dock di bagian bawah layar dan Dynamic Island di tengah atas layar.
 
 | Berkas | Keterangan |
 |---|---|
-| `DZRL-Setup-0.7.8.exe` | Installer, disarankan untuk sebagian besar pengguna |
-| `DZRL-0.7.8-win-x64.zip` | Versi tanpa installer |
+| `DZRL-Setup-0.7.9.exe` | Installer, disarankan untuk sebagian besar pengguna |
+| `DZRL-0.7.9-win-x64.zip` | Versi tanpa installer |
 | `SHA256SUMS.txt` | Untuk memeriksa keutuhan unduhan |
 
 Semua berkas tersedia di halaman [Releases](../../releases/latest).
@@ -39,13 +39,13 @@ DZRL memerlukan Windows 11 64-bit dan ruang kosong sekitar 650 MB.
 
 ### Dengan installer
 
-1. Jalankan `DZRL-Setup-0.7.8.exe`.
+1. Jalankan `DZRL-Setup-0.7.9.exe`.
 2. Installer belum ditandatangani secara digital, sehingga Windows SmartScreen dapat menampilkan peringatan. Pilih **More info** (**Info selengkapnya**), lalu **Run anyway** (**Tetap jalankan**).
 3. Pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna dapat menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
 
 ### Tanpa installer
 
-Ekstrak `DZRL-0.7.8-win-x64.zip`, lalu jalankan `dzrl.exe`. Ketiga berkas berikut harus berada di folder yang sama.
+Ekstrak `DZRL-0.7.9-win-x64.zip`, lalu jalankan `dzrl.exe`. Ketiga berkas berikut harus berada di folder yang sama.
 
 | Berkas | Fungsi |
 |---|---|
@@ -58,7 +58,7 @@ Ekstrak `DZRL-0.7.8-win-x64.zip`, lalu jalankan `dzrl.exe`. Ketiga berkas beriku
 Jalankan perintah ini di PowerShell, lalu cocokkan hasilnya dengan isi `SHA256SUMS.txt`.
 
 ```powershell
-Get-FileHash .\DZRL-Setup-0.7.8.exe
+Get-FileHash .\DZRL-Setup-0.7.9.exe
 ```
 
 ### Menghapus
@@ -72,14 +72,15 @@ Hapus DZRL melalui **Pengaturan Windows → Aplikasi**. Saat proses penghapusan,
 - Ikon membesar saat disorot kursor, dengan penanda aplikasi yang sedang berjalan dan pratinjau jendela secara langsung.
 - Klik kanan aplikasi untuk menyematkan, melepas, atau menutupnya. Klik kanan tombol Start untuk menambahkan aplikasi. Urutan ikon dapat diubah dengan menyeretnya.
 - Enam gaya di **Pengaturan → Dock → Gaya**: Klasik, Bar Tengah, Bar Kiri, Kapsul, Panggung, dan Pojok.
-- Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Dock → Ikon aplikasi**. Ikon File Explorer tersedia dalam versi Bundzo, minimal, atau bawaan Windows.
+- Bar Tengah (ringkas, selebar isinya) dan Bar Kiri (selebar layar) bekerja seperti panel KDE Plasma atau GNOME: Dynamic Island di atas layar mati otomatis, dan di kanan bar muncul tombol ikon tersembunyi, widget island, serta jam. Bar Kiri memuat Sedang Diputar, Rak Berkas, Sesi Fokus, Daftar Tugas, dan Panel Kontrol; Bar Tengah hanya Panel Kontrol, halaman lain dipilih lewat tab di panelnya. Saat ada lagu, kedua bar menampilkan pemutar mini (sampul, judul, visualizer, serta tombol mundur, putar atau jeda, dan maju) yang hilang sendiri bila tidak ada media. Lirik tersinkron muncul saat sampul atau judul disorot; pada Bar Kiri, lirik tampil di ruang kosong bar. Halamannya terbuka di atas bar, begitu juga notifikasi perangkat, unduhan, rapat, dan pengingat.
+- Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Dock → Ikon aplikasi**. Ikon File Explorer tersedia dalam versi Bundzo, minimal, atau bawaan Windows, dan ikon tombol Start dapat memakai logo bawaan Windows.
 - Tersedia efek perkecil jendela (Corong atau Mengecil), folder Unduhan, dan tempat sampah.
 - Cara tampil: Beri ruang, Di atas jendela, atau Sembunyi otomatis. Sembunyi otomatis adalah bawaan untuk Dock dan Dynamic Island.
 - Saat DZRL diatur berjalan ketika masuk Windows, taskbar bawaan disiapkan tetap tersembunyi sejak sesi sebelumnya, sehingga DZRL tampil lebih dulu. Jika DZRL tidak berjalan, arahkan kursor ke tepi bawah layar untuk memunculkan taskbar.
 
 ### Dynamic Island
 
-Dynamic Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk membukanya, lalu berpindah halaman melalui tab di kiri atas atau dengan menggulir.
+Dynamic Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk membukanya, lalu berpindah halaman melalui tab di kiri atas atau dengan menggulir. Pada gaya Dock Bar Tengah dan Bar Kiri, pil ini digantikan widget di bar bawah.
 
 | Halaman | Isi |
 |---|---|
@@ -91,7 +92,7 @@ Dynamic Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk m
 
 - Progres unduhan, pengingat rapat, dan notifikasi perangkat tersambung ikut tampil di Dynamic Island.
 - Arahkan kursor ke tanggal di bagian atas, atau klik, untuk melihat kalender satu bulan beserta acara Kalender Windows.
-- Tombol **^** di sebelah ikon roda gigi membuka ikon tersembunyi milik taskbar Windows, termasuk saat taskbar disembunyikan.
+- Tombol **^** di sebelah ikon roda gigi membuka ikon tersembunyi milik taskbar Windows, termasuk saat taskbar disembunyikan. Pada gaya Bar Tengah dan Bar Kiri, tombol ini hanya ada di bar.
 
 ### Panel Kontrol
 
@@ -136,6 +137,7 @@ Microsoft Office tidak diperlukan karena dokumen diproses oleh LibreOffice yang 
 - Claymorphism, Neomorphism, dan Maximalism mengubah bentuk seluruh antarmuka, bukan hanya warnanya.
 - **Pengaturan → Tampilan → Tema** memasang satu template sekaligus ke Dynamic Island, Dock, dan warna aksen.
 - Saat template Polos dipakai, bahan (Buram atau Kristal), keburaman, dan transparansi dapat diatur di **Pengaturan → Dock → Kaca** dan **Pengaturan → Dynamic Island → Template**.
+- Jendela Pengaturan punya transparansi sendiri di **Pengaturan → Tampilan → Jendela Pengaturan**, sampai 100%, serta pengatur keburaman. Saat dibuat tembus, jendelanya menjadi hitam buram dengan teks putih agar tetap terbaca; keburaman 0% bersama transparansi 100% membuat latarnya bening total.
 - Motif bergerak pada template berhenti saat Dynamic Island tersembunyi, saat aplikasi layar penuh berjalan, atau saat Kurangi animasi diaktifkan.
 - Saat tidak ada aktivitas, mata Bundzo berkedip dan melirik di Dynamic Island. Fitur ini dapat dimatikan di **Pengaturan → Dynamic Island → Saat diam**.
 
