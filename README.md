@@ -2,7 +2,7 @@
 
 # DZRL
 
-Dock dan Dynamic Island untuk Windows 11. Gratis, ditulis dengan Rust, berbahasa Indonesia.
+Dock dan Dynamic Island untuk Windows 11. Gratis, ditulis dengan Rust, mendukung 15 bahasa.
 
 [![Versi](https://img.shields.io/badge/versi-0.7.9-blue)](../../releases/latest)
 ![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
@@ -74,7 +74,7 @@ Hapus DZRL melalui **Pengaturan Windows → Aplikasi**. Saat proses penghapusan,
 - Enam gaya di **Pengaturan → Dock → Gaya**: Klasik, Bar Tengah, Bar Kiri, Kapsul, Panggung, dan Pojok.
 - Bar Tengah (ringkas, selebar isinya) dan Bar Kiri (selebar layar) bekerja seperti panel KDE Plasma atau GNOME: Dynamic Island di atas layar mati otomatis, dan di kanan bar muncul tombol ikon tersembunyi, widget island, serta jam. Bar Kiri memuat Sedang Diputar, Rak Berkas, Sesi Fokus, Daftar Tugas, dan Panel Kontrol; Bar Tengah hanya Panel Kontrol, halaman lain dipilih lewat tab di panelnya. Saat ada lagu, kedua bar menampilkan pemutar mini (sampul, judul, visualizer, serta tombol mundur, putar atau jeda, dan maju) yang hilang sendiri bila tidak ada media. Lirik tersinkron muncul saat sampul atau judul disorot; pada Bar Kiri, lirik tampil di ruang kosong bar. Halamannya terbuka di atas bar, begitu juga notifikasi perangkat, rapat, dan pengingat. Progres unduhan tampil di atas layar seperti Dynamic Island.
 - Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Dock → Ikon aplikasi**. Ikon File Explorer tersedia dalam versi Bundzo, minimal, atau bawaan Windows, dan ikon tombol Start dapat memakai logo bawaan Windows.
-- Tersedia efek perkecil jendela (Corong atau Mengecil), folder Unduhan, dan tempat sampah.
+- Tersedia efek perkecil jendela (Corong atau Mengecil), folder Unduhan, tempat sampah yang dapat dinyalakan atau dimatikan di Pengaturan, serta pintasan angka taskbar (`Win+1`–`0` dan `Win+Shift+1`–`0` saat Dock menyembunyikan taskbar).
 - Cara tampil: Beri ruang, Di atas jendela, atau Sembunyi otomatis. Sembunyi otomatis adalah bawaan untuk Dock dan Dynamic Island.
 - Saat DZRL diatur berjalan ketika masuk Windows, taskbar bawaan disiapkan tetap tersembunyi sejak sesi sebelumnya, sehingga DZRL tampil lebih dulu. Jika DZRL tidak berjalan, arahkan kursor ke tepi bawah layar untuk memunculkan taskbar.
 
@@ -143,7 +143,7 @@ Microsoft Office tidak diperlukan karena dokumen diproses oleh LibreOffice yang 
 
 ### Membuka Pengaturan dan keluar
 
-Buka Pengaturan melalui ikon roda gigi di Dynamic Island atau ikon DZRL di area notifikasi. Jika Dynamic Island dimatikan, Pengaturan juga dapat dibuka dengan menjalankan DZRL sekali lagi. Untuk keluar, pilih **Pengaturan → Umum → Keluar** atau gunakan menu ikon di area notifikasi.
+Buka Pengaturan melalui ikon roda gigi di Dynamic Island atau ikon DZRL di area notifikasi (mendukung roda tetikus, seret bilah gulir, dan **15 bahasa** di **Pengaturan → Umum → Bahasa**: Indonesia, Inggris, Mandarin, Spanyol, Prancis, Arab RTL, Rusia, Portugis, Jerman, Jepang, Hindi, Korea, Italia, Turki, dan Belanda). Jika Dynamic Island dimatikan, Pengaturan juga dapat dibuka dengan menjalankan DZRL sekali lagi. Untuk keluar, pilih **Pengaturan → Umum → Keluar** atau gunakan menu ikon di area notifikasi.
 
 ## Data dan privasi
 
@@ -156,14 +156,14 @@ Pengaturan disimpan di `%APPDATA%\DZRL`.
 
 ## Keterbatasan
 
-- Tombol **^** untuk ikon tersembunyi taskbar hanya berfungsi pada Windows berbahasa Inggris atau Indonesia.
+- Tombol **^** untuk ikon tersembunyi taskbar membaca label sistem dari berkas bahasa Windows terpasang sehingga mendukung berbagai bahasa Windows; pada tata letak Windows yang berubah drastis, buka langsung taskbar bawaan sebagai cadangan.
 - Mode pesawat, Lampu malam, dan pemilihan output suara memakai antarmuka Windows yang tidak terdokumentasi, sehingga dapat berhenti berfungsi setelah pembaruan Windows.
 - Daftar Wi-Fi memerlukan izin akses lokasi Windows.
 - Tombol Batal pada Kirim ke HP tidak menghentikan unduhan yang sedang berjalan.
 - Tata letak dokumen Office hasil konversi dapat berbeda dari Microsoft Office, terutama jika font yang dipakai tidak tersedia.
 - Konversi PDF ke Word menghasilkan kotak-kotak teks, sehingga paragraf dan tabel tidak mudah disunting. Hasil PowerPoint dan PDF/A berupa gambar setiap halaman.
 - Berkas yang dilindungi kata sandi tidak didukung.
-- Teks bawaan wizard installer masih berbahasa Inggris.
+- Wizard installer mendukung 13 bahasa bawaan Inno Setup (Inggris sebagai cadangan untuk bahasa Windows tanpa berkas `.isl`, termasuk Indonesia, Mandarin, dan Hindi).
 
 ## Dukung pengembangan
 
