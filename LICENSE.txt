@@ -1,45 +1,46 @@
-LISENSI PENGGUNA DZRL (FREEWARE)
+DZRL END USER LICENSE (FREEWARE)
 
-Hak cipta (c) 2026 Ilham Fajri. Hak cipta dilindungi.
+Copyright (c) 2026 Ilham Fajri. All rights reserved.
 
-Lisensi ini berlaku untuk binary dan installer resmi DZRL beserta berkas
-yang disertakan ("Aplikasi"). Dengan memasang atau menjalankan Aplikasi,
-Anda menyetujui ketentuan berikut.
+This license applies to the official DZRL binaries and installer and the
+files that come with them (the "Application"). By installing or running the
+Application, you agree to the following terms.
 
-1. Yang boleh dilakukan
-   a. Memakai Aplikasi secara gratis, untuk keperluan pribadi maupun kerja,
-      di perangkat sebanyak yang Anda perlukan.
-   b. Membagikan installer atau zip resmi secara gratis, utuh dan tanpa
-      perubahan, termasuk berkas lisensinya.
+1. What you may do
+   a. Use the Application free of charge, for personal or work purposes, on
+      as many devices as you need.
+   b. Share the official installer or zip free of charge, complete and
+      unmodified, including its license files.
 
-2. Yang tidak boleh dilakukan tanpa izin tertulis dari pemegang hak cipta
-   a. Menjual, menyewakan, atau memungut biaya atas Aplikasi.
-   b. Mengubah Aplikasi atau membagikan versi yang sudah diubah, termasuk
-      mengganti informasi donasi.
-   c. Membongkar, mendekompilasi, atau merekayasa balik Aplikasi, kecuali
-      sejauh diizinkan oleh hukum yang berlaku.
-   d. Memakai nama "DZRL" atau karya seni asli Aplikasi untuk produk lain.
+2. What you may not do without written permission from the copyright holder
+   a. Sell, rent, or charge a fee for the Application.
+   b. Modify the Application or share a modified version, including by
+      replacing the donation information.
+   c. Disassemble, decompile, or reverse engineer the Application, except to
+      the extent permitted by applicable law.
+   d. Use the name "DZRL" or the Application's original artwork for another
+      product.
 
 3. Source code
-   Source code tidak termasuk dalam lisensi ini.
+   The source code is not covered by this license.
 
-4. Donasi
-   Donasi bersifat sukarela. Aplikasi tetap gratis, dan donasi tidak memberi
-   hak, fitur, atau dukungan tambahan.
+4. Donations
+   Donations are voluntary. The Application remains free, and a donation does
+   not grant any additional rights, features, or support.
 
-5. Pihak ketiga
-   Pustaka pihak ketiga tetap tunduk pada lisensinya masing-masing, lihat
-   THIRD-PARTY-NOTICES.txt. Lisensi ini tidak membatasi hak yang diberikan
-   oleh lisensi tersebut. Windows adalah merek dagang Microsoft Corporation.
-   macOS dan Dynamic Island adalah merek dagang Apple Inc. DZRL tidak
-   berafiliasi dengan dan tidak didukung oleh kedua perusahaan itu.
+5. Third parties
+   Third-party libraries remain subject to their own licenses, see
+   THIRD-PARTY-NOTICES.txt. This license does not limit the rights granted by
+   those licenses. Windows is a trademark of Microsoft Corporation. macOS and
+   Dynamic Island are trademarks of Apple Inc. DZRL is not affiliated with or
+   endorsed by either company.
 
-6. Tanpa jaminan
-   APLIKASI DISEDIAKAN "APA ADANYA", TANPA JAMINAN APA PUN, BAIK TERSURAT
-   MAUPUN TERSIRAT, TERMASUK JAMINAN KELAYAKAN JUAL, KESESUAIAN UNTUK TUJUAN
-   TERTENTU, DAN TIDAK ADANYA PELANGGARAN. SEJAUH DIIZINKAN HUKUM, PEMEGANG
-   HAK CIPTA TIDAK BERTANGGUNG JAWAB ATAS KLAIM, KERUGIAN, ATAU KEWAJIBAN APA
-   PUN YANG TIMBUL DARI APLIKASI ATAU PEMAKAIANNYA.
+6. No warranty
+   THE APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW,
+   THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM THE APPLICATION OR ITS USE.
 
-7. Pengakhiran
-   Izin dalam lisensi ini berakhir bila Anda melanggar ketentuannya.
+7. Termination
+   The permissions in this license end if you violate its terms.

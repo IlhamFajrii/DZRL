@@ -1,5 +1,5 @@
-Pustaka pihak ketiga yang dipakai untuk membangun DZRL.
-DZRL juga memuat pustaka standar Rust (MIT OR Apache-2.0): https://github.com/rust-lang/rust
+Third-party libraries used to build DZRL.
+DZRL also includes the Rust standard library (MIT OR Apache-2.0): https://github.com/rust-lang/rust
 
 ========================================================================
 futures 0.3.34 - MIT OR Apache-2.0
@@ -7601,8 +7601,8 @@ DEALINGS IN THE SOFTWARE.
 
 
 ========================================================================
-LibreOffice 26.8.3 - MPL-2.0 (dan lisensi komponennya)
+LibreOffice 26.8.3 - MPL-2.0 (and the licenses of its components)
 ========================================================================
-DZRL menyertakan LibreOffice dari The Document Foundation di folder office, tanpa perubahan pada programnya;
-bantuan, galeri, templat, dan wizard dihilangkan untuk memperkecil ukuran. Teks lisensi lengkap: office\LICENSE.html
-dan office\NOTICE. Kode sumber: https://download.documentfoundation.org/libreoffice/src/26.8.3/
+DZRL ships LibreOffice from The Document Foundation in the office folder. The program itself is unmodified;
+help, gallery, templates, and wizards are removed to reduce size. Full license text: office\LICENSE.html
+and office\NOTICE. Source code: https://download.documentfoundation.org/libreoffice/src/26.8.3/
