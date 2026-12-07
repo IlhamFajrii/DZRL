@@ -2,7 +2,7 @@
 
 # DZRL
 
-Dock dan Dynamic Island untuk Windows 11. Gratis, ditulis dengan Rust, mendukung 15 bahasa.
+Taskbar pengganti dan DZRL Island untuk Windows 11. Gratis, ditulis dengan Rust, mendukung 15 bahasa.
 
 [![Versi](https://img.shields.io/badge/versi-0.7.9-blue)](../../releases/latest)
 ![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
@@ -21,7 +21,7 @@ Dock dan Dynamic Island untuk Windows 11. Gratis, ditulis dengan Rust, mendukung
 
 </div>
 
-DZRL menaruh Dock di bagian bawah layar dan Dynamic Island di tengah atas layar. Dock memuat aplikasi yang disematkan dan yang sedang berjalan. Dynamic Island menyatukan kontrol musik, rak berkas, sesi fokus, daftar tugas, dan panel kontrol. Antarmukanya digambar secara native, tanpa Electron maupun web view.
+DZRL menaruh Taskbar di bagian bawah layar dan DZRL Island di tengah atas layar. Taskbar memuat aplikasi yang disematkan dan yang sedang berjalan. DZRL Island menyatukan kontrol musik, rak berkas, sesi fokus, daftar tugas, dan panel kontrol. Antarmukanya digambar secara native, tanpa Electron maupun web view.
 
 ## Unduhan
 
@@ -50,7 +50,7 @@ Ekstrak `DZRL-0.7.9-win-x64.zip`, lalu jalankan `dzrl.exe`. Ketiga berkas beriku
 | Berkas | Fungsi |
 |---|---|
 | `dzrl.exe` | Aplikasi utama |
-| `dzrl-guard.exe` | Memulihkan taskbar jika DZRL tertutup secara paksa |
+| `dzrl-guard.exe` | Memulihkan taskbar Windows jika DZRL tertutup secara paksa |
 | `dzrl-hook.exe` | Helper Alt+Tab, hanya dipakai bila Alt+Tab DZRL dinyalakan dan Anda mengizinkannya berjalan sebagai administrator |
 
 ### Memeriksa keutuhan unduhan
@@ -67,20 +67,21 @@ Hapus DZRL melalui **Pengaturan Windows → Aplikasi**. Saat proses penghapusan,
 
 ## Fitur
 
-### Dock
+### Taskbar
 
 - Ikon membesar saat disorot kursor, dengan penanda aplikasi yang sedang berjalan dan pratinjau jendela secara langsung.
 - Klik kanan aplikasi untuk menyematkan, melepas, atau menutupnya. Klik kanan tombol Start untuk menambahkan aplikasi. Urutan ikon dapat diubah dengan menyeretnya.
-- Enam gaya di **Pengaturan → Dock → Gaya**: Klasik, Bar Tengah, Bar Kiri, Kapsul, Panggung, dan Pojok.
-- Bar Tengah (ringkas, selebar isinya) dan Bar Kiri (selebar layar) bekerja seperti panel KDE Plasma atau GNOME: Dynamic Island di atas layar mati otomatis, dan di kanan bar muncul tombol ikon tersembunyi, widget island, serta jam. Bar Kiri memuat Sedang Diputar, Rak Berkas, Sesi Fokus, Daftar Tugas, dan Panel Kontrol; Bar Tengah hanya Panel Kontrol, halaman lain dipilih lewat tab di panelnya. Saat ada lagu, kedua bar menampilkan pemutar mini (sampul, judul, visualizer, serta tombol mundur, putar atau jeda, dan maju) yang hilang sendiri bila tidak ada media. Lirik tersinkron muncul saat sampul atau judul disorot; pada Bar Kiri, lirik tampil di ruang kosong bar. Halamannya terbuka di atas bar, begitu juga notifikasi perangkat, rapat, dan pengingat. Progres unduhan tampil di atas layar seperti Dynamic Island.
-- Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Dock → Ikon aplikasi**. Ikon File Explorer tersedia dalam versi Bundzo, minimal, atau bawaan Windows, dan ikon tombol Start dapat memakai logo bawaan Windows.
-- Tersedia efek perkecil jendela (Corong atau Mengecil), folder Unduhan, tempat sampah yang dapat dinyalakan atau dimatikan di Pengaturan, serta pintasan angka taskbar (`Win+1`–`0` dan `Win+Shift+1`–`0` saat Dock menyembunyikan taskbar).
-- Cara tampil: Beri ruang, Di atas jendela, atau Sembunyi otomatis. Sembunyi otomatis adalah bawaan untuk Dock dan Dynamic Island.
-- Saat DZRL diatur berjalan ketika masuk Windows, taskbar bawaan disiapkan tetap tersembunyi sejak sesi sebelumnya, sehingga DZRL tampil lebih dulu. Jika DZRL tidak berjalan, arahkan kursor ke tepi bawah layar untuk memunculkan taskbar.
+- Enam gaya di **Pengaturan → Taskbar → Gaya**: Klasik, Bar Tengah, Bar Kiri, Kapsul, Panggung, dan Pojok.
+- Bar Tengah (ringkas, selebar isinya) dan Bar Kiri (selebar layar) bekerja seperti panel KDE Plasma atau GNOME: DZRL Island di atas layar mati otomatis, dan di kanan bar muncul tombol ikon tersembunyi, widget island, serta jam. Bar Kiri memuat Sedang Diputar, Rak Berkas, Sesi Fokus, Daftar Tugas, dan Panel Kontrol; Bar Tengah hanya Panel Kontrol, halaman lain dipilih lewat tab di panelnya.
+- Saat ada lagu, kedua bar menampilkan pemutar mini (sampul, judul, visualizer, serta tombol mundur, putar atau jeda, dan maju) yang hilang sendiri bila tidak ada media. Lirik tersinkron muncul saat sampul atau judul disorot; pada Bar Kiri, lirik tampil di ruang kosong bar. Halamannya terbuka di atas bar, begitu juga notifikasi perangkat, rapat, dan pengingat. Progres unduhan tampil di atas layar seperti DZRL Island.
+- Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Taskbar → Ikon aplikasi**. Ikon File Explorer tersedia dalam versi Bundzo, minimal, atau bawaan Windows, dan ikon tombol Start dapat memakai logo bawaan Windows.
+- Tersedia efek perkecil jendela (Corong atau Mengecil), folder Unduhan, tempat sampah yang dapat dinyalakan atau dimatikan di Pengaturan, serta pintasan angka Taskbar (`Win+1` sampai `Win+0`, juga dengan `Shift`, saat taskbar Windows disembunyikan).
+- Cara tampil: Beri ruang, Di atas jendela, atau Sembunyi otomatis. Sembunyi otomatis adalah bawaan untuk Taskbar dan DZRL Island.
+- Saat DZRL diatur berjalan ketika masuk Windows, taskbar Windows disiapkan tetap tersembunyi sejak sesi sebelumnya, sehingga DZRL tampil lebih dulu. Jika DZRL tidak berjalan, arahkan kursor ke tepi bawah layar untuk memunculkan taskbar Windows.
 
-### Dynamic Island
+### DZRL Island
 
-Dynamic Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk membukanya, lalu berpindah halaman melalui tab di kiri atas atau dengan menggulir. Pada gaya Dock Bar Tengah dan Bar Kiri, pil ini digantikan widget di bar bawah.
+DZRL Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk membukanya, lalu berpindah halaman melalui tab di kiri atas atau dengan menggulir. Pada gaya Bar Tengah dan Bar Kiri, pil ini digantikan widget di bar bawah.
 
 | Halaman | Isi |
 |---|---|
@@ -90,9 +91,9 @@ Dynamic Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk m
 | Daftar Tugas | Tugas dan pengingat (`Ctrl+Alt+N`) |
 | Panel Kontrol | Wi-Fi, Bluetooth, volume, kecerahan, tangkapan layar, output suara, dan sakelar cepat |
 
-- Progres unduhan, pengingat rapat, dan notifikasi perangkat tersambung ikut tampil di Dynamic Island.
+- Progres unduhan, pengingat rapat, dan notifikasi perangkat tersambung ikut tampil di DZRL Island.
 - Arahkan kursor ke tanggal di bagian atas, atau klik, untuk melihat kalender satu bulan beserta acara Kalender Windows.
-- Tombol **^** di sebelah ikon roda gigi membuka ikon tersembunyi milik taskbar Windows, termasuk saat taskbar disembunyikan. Pada gaya Bar Tengah dan Bar Kiri, tombol ini hanya ada di bar.
+- Tombol **^** di sebelah ikon roda gigi membuka ikon tersembunyi milik taskbar Windows, termasuk saat taskbar itu disembunyikan. Pada gaya Bar Tengah dan Bar Kiri, tombol ini hanya ada di bar.
 
 ### Panel Kontrol
 
@@ -119,7 +120,7 @@ DZRL dapat menggantikan pengalih jendela bawaan Windows. Fitur ini mati secara b
 
 ### Konversi berkas
 
-Seret berkas ke Dynamic Island, lalu pilih zona **Aksi cepat**. Tombol yang tampil menyesuaikan jenis berkas, dan hasilnya disimpan di folder yang sama.
+Seret berkas ke DZRL Island, lalu pilih zona **Aksi cepat**. Tombol yang tampil menyesuaikan jenis berkas, dan hasilnya disimpan di folder yang sama.
 
 | Berkas asal | Hasil |
 |---|---|
@@ -133,17 +134,17 @@ Microsoft Office tidak diperlukan karena dokumen diproses oleh LibreOffice yang 
 
 ### Tampilan
 
-- Tersedia 13 template untuk Dynamic Island dan Dock: Grafit, Samudra, Aurora, Senja, Sakura, Anggur, Terminal, Orbit, Kontur, Gelombang, Claymorphism, Neomorphism, dan Maximalism. Pilihan bawaannya Polos.
-- Claymorphism, Neomorphism, dan Maximalism mengubah bentuk seluruh antarmuka, bukan hanya warnanya.
-- **Pengaturan → Tampilan → Tema** memasang satu template sekaligus ke Dynamic Island, Dock, dan warna aksen.
-- Saat template Polos dipakai, bahan (Buram atau Kristal), keburaman, dan transparansi dapat diatur di **Pengaturan → Dock → Kaca** dan **Pengaturan → Dynamic Island → Template**.
+- Tersedia 13 template untuk DZRL Island dan Taskbar: Grafit, Samudra, Aurora, Senja, Sakura, Anggur, Terminal, Orbit, Kontur, Gelombang, Claymorphism, Neomorphism, dan Maximalism. Pilihan bawaannya Polos.
+- Claymorphism, Neomorphism, dan Maximalism juga mengubah bentuk seluruh antarmuka.
+- **Pengaturan → Tampilan → Tema** memasang satu template sekaligus ke DZRL Island, Taskbar, dan warna aksen.
+- Saat template Polos dipakai, bahan (Buram atau Kristal), keburaman, dan transparansi dapat diatur di **Pengaturan → Taskbar → Kaca** dan **Pengaturan → DZRL Island → Template**.
 - Jendela Pengaturan punya transparansi sendiri di **Pengaturan → Tampilan → Jendela Pengaturan**, sampai 100%, serta pengatur keburaman. Saat dibuat tembus, jendelanya menjadi hitam buram dengan teks putih agar tetap terbaca; keburaman 0% bersama transparansi 100% membuat latarnya bening total.
-- Motif bergerak pada template berhenti saat Dynamic Island tersembunyi, saat aplikasi layar penuh berjalan, atau saat Kurangi animasi diaktifkan.
-- Saat tidak ada aktivitas, mata Bundzo berkedip dan melirik di Dynamic Island. Fitur ini dapat dimatikan di **Pengaturan → Dynamic Island → Saat diam**.
+- Motif bergerak pada template berhenti saat DZRL Island tersembunyi, saat aplikasi layar penuh berjalan, atau saat Kurangi animasi diaktifkan.
+- Saat tidak ada aktivitas, mata Bundzo berkedip dan melirik di DZRL Island. Fitur ini dapat dimatikan di **Pengaturan → DZRL Island → Saat diam**.
 
 ### Membuka Pengaturan dan keluar
 
-Buka Pengaturan melalui ikon roda gigi di Dynamic Island atau ikon DZRL di area notifikasi (mendukung roda tetikus, seret bilah gulir, dan **15 bahasa** di **Pengaturan → Umum → Bahasa**: Indonesia, Inggris, Mandarin, Spanyol, Prancis, Arab RTL, Rusia, Portugis, Jerman, Jepang, Hindi, Korea, Italia, Turki, dan Belanda). Jika Dynamic Island dimatikan, Pengaturan juga dapat dibuka dengan menjalankan DZRL sekali lagi. Untuk keluar, pilih **Pengaturan → Umum → Keluar** atau gunakan menu ikon di area notifikasi.
+Buka Pengaturan melalui ikon roda gigi di DZRL Island atau ikon DZRL di area notifikasi. Jendelanya bisa digulir dengan roda tetikus atau dengan menyeret bilah gulir. Bahasa dipilih di **Pengaturan → Umum → Bahasa**: Indonesia, Inggris, Mandarin, Spanyol, Prancis, Arab RTL, Rusia, Portugis, Jerman, Jepang, Hindi, Korea, Italia, Turki, dan Belanda. Jika DZRL Island dimatikan, Pengaturan juga dapat dibuka dengan menjalankan DZRL sekali lagi. Untuk keluar, pilih **Pengaturan → Umum → Keluar** atau gunakan menu ikon di area notifikasi.
 
 ## Data dan privasi
 
@@ -156,7 +157,7 @@ Pengaturan disimpan di `%APPDATA%\DZRL`.
 
 ## Keterbatasan
 
-- Tombol **^** untuk ikon tersembunyi taskbar membaca label sistem dari berkas bahasa Windows terpasang sehingga mendukung berbagai bahasa Windows; pada tata letak Windows yang berubah drastis, buka langsung taskbar bawaan sebagai cadangan.
+- Tombol **^** untuk ikon tersembunyi taskbar Windows membaca label sistem dari berkas bahasa Windows terpasang sehingga mendukung berbagai bahasa Windows; pada tata letak Windows yang berubah drastis, buka langsung taskbar bawaan sebagai cadangan.
 - Mode pesawat, Lampu malam, dan pemilihan output suara memakai antarmuka Windows yang tidak terdokumentasi, sehingga dapat berhenti berfungsi setelah pembaruan Windows.
 - Daftar Wi-Fi memerlukan izin akses lokasi Windows.
 - Tombol Batal pada Kirim ke HP tidak menghentikan unduhan yang sedang berjalan.
