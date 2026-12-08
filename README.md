@@ -92,6 +92,7 @@ DZRL Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk memb
 | Panel Kontrol | Wi-Fi, Bluetooth, volume, kecerahan, tangkapan layar, output suara, dan sakelar cepat |
 
 - Progres unduhan, pengingat rapat, dan notifikasi perangkat tersambung ikut tampil di DZRL Island.
+- Cuaca sesuai lokasi Anda (ikon kondisi, suhu, dan nama kota) tampil di pil dan di bagian atas halaman yang terbuka. Arahkan kursor ke sana untuk melihat perkiraan lima jam ke depan, kelembapan, angin, dan curah hujan. Cuaca menyala secara bawaan dan dimatikan di **Pengaturan → DZRL Island → Isi yang ditampilkan**.
 - Arahkan kursor ke tanggal di bagian atas, atau klik, untuk melihat kalender satu bulan beserta acara Kalender Windows.
 - Tombol **^** di sebelah ikon roda gigi membuka ikon tersembunyi milik taskbar Windows, termasuk saat taskbar itu disembunyikan. Pada gaya Bar Tengah dan Bar Kiri, tombol ini hanya ada di bar.
 
@@ -154,12 +155,13 @@ Pengaturan disimpan di `%APPDATA%\DZRL`.
 - Jika berkas `.lrc` lokal tidak tersedia, judul, artis, album, dan durasi lagu dikirim ke [LRCLIB](https://lrclib.net) untuk mencari lirik. Fitur ini dapat dimatikan di Pengaturan.
 - Fitur Kirim ke HP menjalankan server web sementara di jaringan lokal dengan tautan acak, dan berhenti setelah 15 menit tanpa aktivitas.
 - Konversi HTML ke PDF menjalankan skrip pada halaman tersebut, sama seperti saat dibuka di peramban.
+- Cuaca menyala secara bawaan. DZRL membaca lokasi dari Windows, lalu mengirim koordinat yang dibulatkan (ketelitian sekitar 1 km) ke [MET Norway](https://api.met.no) kira-kira tiap 30 menit. Nama kota dicocokkan di komputer Anda dengan daftar yang ikut dipaketkan. Matikan Cuaca di Pengaturan jika tidak ingin lokasi dipakai. Pada gaya Bar Tengah dan Bar Kiri cuaca selalu menyala; untuk menghentikannya, matikan akses lokasi di Windows atau pilih gaya lain.
 
 ## Keterbatasan
 
 - Tombol **^** untuk ikon tersembunyi taskbar Windows membaca label sistem dari berkas bahasa Windows terpasang sehingga mendukung berbagai bahasa Windows; pada tata letak Windows yang berubah drastis, buka langsung taskbar bawaan sebagai cadangan.
 - Mode pesawat, Lampu malam, dan pemilihan output suara memakai antarmuka Windows yang tidak terdokumentasi, sehingga dapat berhenti berfungsi setelah pembaruan Windows.
-- Daftar Wi-Fi memerlukan izin akses lokasi Windows.
+- Daftar Wi-Fi dan cuaca memerlukan izin akses lokasi Windows.
 - Tombol Batal pada Kirim ke HP tidak menghentikan unduhan yang sedang berjalan.
 - Tata letak dokumen Office hasil konversi dapat berbeda dari Microsoft Office, terutama jika font yang dipakai tidak tersedia.
 - Konversi PDF ke Word menghasilkan kotak-kotak teks, sehingga paragraf dan tabel tidak mudah disunting. Hasil PowerPoint dan PDF/A berupa gambar setiap halaman.
@@ -179,5 +181,7 @@ Jika DZRL bermanfaat, Anda dapat mendukung pengembangannya melalui QRIS **DzrlDe
 DZRL gratis dipakai untuk keperluan pribadi maupun kerja. Installer dan zip resmi boleh dibagikan ulang secara utuh dan gratis, tetapi tidak untuk dijual. Source code tidak termasuk dalam lisensi ini. Ketentuan lengkap tersedia di [LICENSE.txt](LICENSE.txt).
 
 Lisensi pustaka pihak ketiga tercantum di [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). DZRL menyertakan [LibreOffice](https://www.libreoffice.org) dari The Document Foundation (MPL-2.0), dengan teks lisensi di folder `office`.
+
+Data cuaca berasal dari [MET Norway](https://www.met.no) dan daftar kota dari [GeoNames](https://www.geonames.org), keduanya berlisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Lirik yang dicari lewat internet berasal dari [LRCLIB](https://lrclib.net); hak cipta lirik tetap milik pemegang haknya.
 
 Copyright © 2026 Ilham Fajri.

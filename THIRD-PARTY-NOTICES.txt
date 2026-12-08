@@ -7606,3 +7606,14 @@ LibreOffice 26.8.3 - MPL-2.0 (and the licenses of its components)
 DZRL ships LibreOffice from The Document Foundation in the office folder. The program itself is unmodified;
 help, gallery, templates, and wizards are removed to reduce size. Full license text: office\LICENSE.html
 and office\NOTICE. Source code: https://download.documentfoundation.org/libreoffice/src/26.8.3/
+
+========================================================================
+Weather and city data - CC BY 4.0
+========================================================================
+Weather forecasts: data from MET Norway (https://www.met.no), licensed under CC BY 4.0.
+DZRL rounds and reformats the values it shows.
+City names: GeoNames cities15000 (https://www.geonames.org), licensed under CC BY 4.0.
+Changes: reduced to name, latitude, and longitude; coordinates rounded to two decimals;
+city sections (feature code PPLX) removed.
+License: https://creativecommons.org/licenses/by/4.0/legalcode
+The data is provided without warranty. MET Norway and GeoNames do not endorse DZRL.

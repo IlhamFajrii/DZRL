@@ -29,18 +29,33 @@ Application, you agree to the following terms.
    not grant any additional rights, features, or support.
 
 5. Third parties
-   Third-party libraries remain subject to their own licenses, see
+   Third-party libraries and data remain subject to their own licenses, see
    THIRD-PARTY-NOTICES.txt. This license does not limit the rights granted by
-   those licenses. Windows is a trademark of Microsoft Corporation. macOS and
-   Dynamic Island are trademarks of Apple Inc. DZRL is not affiliated with or
-   endorsed by either company.
+   those licenses. Weather data comes from MET Norway and city names come from
+   GeoNames, both under CC BY 4.0. Lyrics searched online come from LRCLIB.
+   The lyrics belong to their rights holders, and this license grants no rights
+   to them. Windows is a trademark of Microsoft Corporation. macOS and Dynamic
+   Island are trademarks of Apple Inc. LibreOffice is a trademark of The
+   Document Foundation. DZRL is not affiliated with or endorsed by any of them.
 
-6. No warranty
+6. Online services and location
+   a. Weather is on by default. The Application reads your location from
+      Windows and sends coordinates rounded to about 1 km to MET Norway. You
+      can turn weather off in Settings. The Bar Tengah and Bar Kiri taskbar
+      styles keep it on; to stop it there, turn off location access in Windows
+      or choose another style.
+   b. When no local lyrics file exists, the Application sends the song title,
+      artist, album, and duration to LRCLIB. You can turn this off in Settings.
+   c. The copyright holder does not run these services. They may change or stop
+      at any time, and their data may be wrong. Do not rely on the weather
+      forecast where safety is at stake.
+
+7. No warranty
    THE APPLICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
    OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
    PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY LAW,
    THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
    LIABILITY ARISING FROM THE APPLICATION OR ITS USE.
 
-7. Termination
+8. Termination
    The permissions in this license end if you violate its terms.
