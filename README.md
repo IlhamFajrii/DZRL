@@ -4,7 +4,7 @@
 
 Taskbar pengganti dan DZRL Island untuk Windows 11. Gratis, ditulis dengan Rust, mendukung 15 bahasa.
 
-[![Versi](https://img.shields.io/badge/versi-0.7.9-blue)](../../releases/latest)
+[![Versi](https://img.shields.io/badge/versi-0.7.10-blue)](../../releases/latest)
 ![Platform](https://img.shields.io/badge/Windows_11-x64-0078D4)
 [![Lisensi](https://img.shields.io/badge/lisensi-Freeware-success)](LICENSE.txt)
 
@@ -27,8 +27,8 @@ DZRL menaruh Taskbar di bagian bawah layar dan DZRL Island di tengah atas layar.
 
 | Berkas | Keterangan |
 |---|---|
-| `DZRL-Setup-0.7.9.exe` | Installer, disarankan untuk sebagian besar pengguna |
-| `DZRL-0.7.9-win-x64.zip` | Versi tanpa installer |
+| `DZRL-Setup-0.7.10.exe` | Installer, disarankan untuk sebagian besar pengguna |
+| `DZRL-0.7.10-win-x64.zip` | Versi tanpa installer |
 | `SHA256SUMS.txt` | Untuk memeriksa keutuhan unduhan |
 
 Semua berkas tersedia di halaman [Releases](../../releases/latest).
@@ -39,13 +39,13 @@ DZRL memerlukan Windows 11 64-bit dan ruang kosong sekitar 650 MB.
 
 ### Dengan installer
 
-1. Jalankan `DZRL-Setup-0.7.9.exe`.
+1. Jalankan `DZRL-Setup-0.7.10.exe`.
 2. Installer belum ditandatangani secara digital, sehingga Windows SmartScreen dapat menampilkan peringatan. Pilih **More info** (**Info selengkapnya**), lalu **Run anyway** (**Tetap jalankan**).
 3. Pilih pemasangan untuk Anda sendiri (tanpa hak administrator) atau untuk semua pengguna (perlu hak administrator). Pilihan untuk semua pengguna dapat menjalankan DZRL setiap kali akun mana pun masuk ke Windows.
 
 ### Tanpa installer
 
-Ekstrak `DZRL-0.7.9-win-x64.zip`, lalu jalankan `dzrl.exe`. Ketiga berkas berikut harus berada di folder yang sama.
+Ekstrak `DZRL-0.7.10-win-x64.zip`, lalu jalankan `dzrl.exe`. Ketiga berkas berikut harus berada di folder yang sama.
 
 | Berkas | Fungsi |
 |---|---|
@@ -58,7 +58,7 @@ Ekstrak `DZRL-0.7.9-win-x64.zip`, lalu jalankan `dzrl.exe`. Ketiga berkas beriku
 Jalankan perintah ini di PowerShell, lalu cocokkan hasilnya dengan isi `SHA256SUMS.txt`.
 
 ```powershell
-Get-FileHash .\DZRL-Setup-0.7.9.exe
+Get-FileHash .\DZRL-Setup-0.7.10.exe
 ```
 
 ### Menghapus
@@ -77,7 +77,8 @@ Hapus DZRL melalui **Pengaturan Windows → Aplikasi**. Saat proses penghapusan,
 - Ikon aplikasi dan tombol Start dapat diganti di **Pengaturan → Taskbar → Ikon aplikasi**. Ikon File Explorer tersedia dalam versi Bundzo, minimal, atau bawaan Windows, dan ikon tombol Start dapat memakai logo bawaan Windows.
 - Tersedia efek perkecil jendela (Corong atau Mengecil), folder Unduhan, tempat sampah yang dapat dinyalakan atau dimatikan di Pengaturan, serta pintasan angka Taskbar (`Win+1` sampai `Win+0`, juga dengan `Shift`, saat taskbar Windows disembunyikan).
 - Cara tampil: Beri ruang, Di atas jendela, atau Sembunyi otomatis. Sembunyi otomatis adalah bawaan untuk Taskbar dan DZRL Island.
-- Saat DZRL diatur berjalan ketika masuk Windows, taskbar Windows disiapkan tetap tersembunyi sejak sesi sebelumnya, sehingga DZRL tampil lebih dulu. Jika DZRL tidak berjalan, arahkan kursor ke tepi bawah layar untuk memunculkan taskbar Windows.
+- Saat DZRL diatur berjalan ketika masuk Windows, taskbar Windows disiapkan tetap tersembunyi sejak sesi sebelumnya. Taskbar dan DZRL Island muncul bersamaan tanpa menunggu Explorer selesai dimuat, lalu taskbar Windows disembunyikan begitu Explorer siap. Jika DZRL tidak berjalan, arahkan kursor ke tepi bawah layar untuk memunculkan taskbar Windows.
+- **Pengaturan → Umum → Prioritas tinggi** menjalankan DZRL dengan prioritas proses tinggi. Sakelar ini mati secara bawaan dan langsung berlaku tanpa memulai ulang DZRL.
 
 ### DZRL Island
 
@@ -98,7 +99,17 @@ DZRL Island berupa pil di tengah atas layar. Arahkan kursor atau klik untuk memb
 
 ### Panel Kontrol
 
-Ikon bulat Wi-Fi dan Bluetooth menyalakan atau mematikan radio, sedangkan bagian lain pada barisnya membuka daftar jaringan atau perangkat. Jaringan tersimpan dapat disambungkan langsung. Jaringan baru dan perangkat Bluetooth dibuka melalui panel Windows.
+Ikon bulat Wi-Fi dan Bluetooth menyalakan atau mematikan radio, sedangkan bagian lain pada barisnya membuka daftar jaringan atau perangkat. Seperti di Windows, klik sebuah jaringan atau perangkat untuk memunculkan tombolnya.
+
+| Pilihan | Tombol |
+|---|---|
+| Jaringan Wi-Fi yang tersambung | Putuskan, Lupakan |
+| Jaringan Wi-Fi tersimpan | Sambungkan, Lupakan |
+| Jaringan Wi-Fi baru | Sambungkan, lalu ketik kata sandi dan tekan Enter |
+| Perangkat audio Bluetooth (headset, speaker) | Sambungkan atau Putuskan, Lupakan |
+| Perangkat Bluetooth lain | Lupakan |
+
+Jika kata sandi salah, jaringannya tidak disimpan dan DZRL memberi tahu Anda. Jaringan kantor (802.1X) dan jaringan WEP disambungkan melalui daftar jaringan Windows.
 
 Mode pesawat, hotspot seluler, dan Lampu malam dapat diubah langsung. Cast, Proyeksikan, dan Teks langsung membuka panel Windows, sedangkan Berbagi sekitar dan Aksesibilitas membuka Pengaturan Windows.
 
@@ -155,6 +166,7 @@ Pengaturan disimpan di `%APPDATA%\DZRL`.
 - Jika berkas `.lrc` lokal tidak tersedia, judul, artis, album, dan durasi lagu dikirim ke [LRCLIB](https://lrclib.net) untuk mencari lirik. Fitur ini dapat dimatikan di Pengaturan.
 - Fitur Kirim ke HP menjalankan server web sementara di jaringan lokal dengan tautan acak, dan berhenti setelah 15 menit tanpa aktivitas.
 - Konversi HTML ke PDF menjalankan skrip pada halaman tersebut, sama seperti saat dibuka di peramban.
+- Kata sandi Wi-Fi yang Anda ketik di Panel Kontrol diserahkan ke Windows dan disimpan sebagai profil jaringan Windows, sama seperti bila disambungkan dari taskbar Windows. DZRL tidak menyimpan atau mencatatnya.
 - Cuaca menyala secara bawaan. DZRL membaca lokasi dari Windows, lalu mengirim koordinat yang dibulatkan (ketelitian sekitar 1 km) ke [MET Norway](https://api.met.no) kira-kira tiap 30 menit. Nama kota dicocokkan di komputer Anda dengan daftar yang ikut dipaketkan. Matikan Cuaca di Pengaturan jika tidak ingin lokasi dipakai. Pada gaya Bar Tengah dan Bar Kiri cuaca selalu menyala; untuk menghentikannya, matikan akses lokasi di Windows atau pilih gaya lain.
 
 ## Keterbatasan
@@ -162,6 +174,8 @@ Pengaturan disimpan di `%APPDATA%\DZRL`.
 - Tombol **^** untuk ikon tersembunyi taskbar Windows membaca label sistem dari berkas bahasa Windows terpasang sehingga mendukung berbagai bahasa Windows; pada tata letak Windows yang berubah drastis, buka langsung taskbar bawaan sebagai cadangan.
 - Mode pesawat, Lampu malam, dan pemilihan output suara memakai antarmuka Windows yang tidak terdokumentasi, sehingga dapat berhenti berfungsi setelah pembaruan Windows.
 - Daftar Wi-Fi dan cuaca memerlukan izin akses lokasi Windows.
+- Jaringan Wi-Fi tersembunyi belum dapat disambungkan dari Panel Kontrol.
+- Perangkat audio Bluetooth hanya dapat disambungkan bila sedang menyala dan berada dalam jangkauan. DZRL mengenalinya dari nama perangkat suaranya, sehingga perangkat yang namanya tidak muncul di sana tidak mendapat tombol Sambungkan. Windows tidak menyediakan cara resmi untuk menyambung perangkat Bluetooth lain, jadi perangkat itu hanya dapat dilupakan.
 - Tombol Batal pada Kirim ke HP tidak menghentikan unduhan yang sedang berjalan.
 - Tata letak dokumen Office hasil konversi dapat berbeda dari Microsoft Office, terutama jika font yang dipakai tidak tersedia.
 - Konversi PDF ke Word menghasilkan kotak-kotak teks, sehingga paragraf dan tabel tidak mudah disunting. Hasil PowerPoint dan PDF/A berupa gambar setiap halaman.
